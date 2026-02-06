@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeafConnect - Community Services Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"
+    <link href=""
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hands"></i>
+                <span>DeafConnect</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                <li class="nav-item"><button class="login-btn" onclick="showLogin()">Login</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Welcome to <span class="highlight">DeafConnect</span></h1>
+                <p>You've come to the right place! We're here to help you access everything you need—emergency services, professional interpreters, and a supportive community. This website connects you with the people and resources that matter most. Let us help you communicate freely and get the support you deserve.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="showSignup()">Get Started</button>
+                    <button class="btn btn-emergency" onclick="showEmergency()">
+                        <i class="fas fa-exclamation-triangle"></i> Emergency SOS
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-graphic">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+
+    <section id="services" class="services">
+        <img class="pexels" src="pexels-shvets-production-7516363.jpg"
+        <div class="container">
+            <h2>Our Services</h2>
+            
+            <div class="services-grid" >
+                
+                <div class="service-card emergency-card">
+                    <div class="service-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Emergency Services</h3>
+                    <p>Immediate access to police, medical, and fire services with visual communication</p>
+                    <button class="btn btn-service" onclick="accessEmergency()">Access Now</button>
+                </div>
+                <div class="service-card interpreter-card">
+                    <div class="service-icon">
+                        <i class="fas fa-sign-language"></i>
+                    </div>
+                    <h3>Interpreter Services</h3>
+                    <p>Connect with certified sign language interpreters via video call</p>
+                    <button class="btn btn-service" onclick="callInterpreter()">Call Interpreter</button>
+                </div>
+                <div class="service-card social-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Social Work Support</h3>
+                    <p>Access social workers and community support services</p>
+                    <button class="btn btn-service" onclick="accessSocialWork()">Get Support</button>
+                </div>
+                <div class="service-card education-card">
+                    <div class="service-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education & Bursaries</h3>
+                    <p>Find educational opportunities and financial support programs</p>
+                    <button class="btn btn-service" onclick="accessEducation()">Learn More</button>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <!-- Empowerment Message Section -->
+    <section class="empowerment-section">
+        <div class="container">
+            <div class="empowerment-content">
+                <p class="empowerment-text" onclick="showEmpowermentMessage(1)">
+                    The Deaf community is vibrant, talented, and full of potential, yet many face barriers in accessing essential services and communication tools. DeafConnect is designed to empower Deaf individuals by providing a platform where communication is simple, clear, and immediate.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(2)">
+                    Through this app, Deaf people can easily reach support services, connect with professionals, and engage with their communities without the stress of language barriers. Every interaction becomes meaningful, every question receives attention, and every need is addressed.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(3)">
+                    By embracing technology that prioritizes sign language and accessibility, we recognize the unique strengths of the Deaf community while removing the obstacles that often make everyday tasks challenging. DeafConnect does more than provide a service—it fosters independence, confidence, and inclusion.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(4)">
+                    Imagine a world where Deaf people no longer have to struggle to access help or feel isolated. DeafConnect creates that world by offering tools that are easy to use, responsive, and empowering. It encourages self-expression, promotes equal opportunities, and ensures that Deaf individuals are seen, heard, and supported.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(5)">
+                    With every notification, chat, or video call, the app strengthens connections and builds bridges between the Deaf community and the world around them. It reminds society that accessibility is not optional—it is a right. It shows that communication should never be a barrier to care, education, employment, or social engagement.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(6)">
+                    By celebrating Deaf culture and providing innovative solutions, DeafConnect inspires a future where Deaf people can thrive, fully participate, and lead independent lives. This app is more than technology; it is a symbol of respect, equality, and empowerment.
+                </p>
+                
+                <p class="empowerment-text" onclick="showEmpowermentMessage(7)">
+                    DeafConnect stands as a positive reminder that every person deserves access, understanding, and the ability to communicate freely. It reflects a commitment to inclusivity, compassion, and progress, ensuring that the Deaf community receives the support and recognition it has always deserved.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Pop-up message container -->
+        <div id="empowermentPopup" class="empowerment-popup">
+            <span id="popupMessage"></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About DeafConnect</h2>
+                    <p>DeafConnect is a dedicated platform designed to bridge the communication gap between the deaf community and essential services. 
+                        We understand the unique challenges faced by deaf individuals when accessing emergency services,
+                         educational opportunities, and social support.
+                   </p>
+
+                    <!-- YouTube Video Link -->
+                    <div class="video-section">
+                        <h3>📺 Watch Our Story</h3>
+                        <p>Learn more about how DeafConnect is making a difference in the Deaf Community:</p>
+                        <a href="https://www.youtube.com/results?search_query=Connect+hear+app+for+accessible+service%27s+for+the+Deaf+Community" 
+                           target="_blank" 
+                           class="youtube-link">
+                            <i class="fab fa-youtube"></i>
+                            Watch: Connect Hear App for Accessible Services for the Deaf Community
+                        </a>
+                        <p class="video-description">
+                            <em>Discover how our platform empowers the Deaf community with accessible emergency services, 
+                            interpreter connections, and community support. See real stories and examples of how DeafConnect 
+                            is transforming communication and accessibility.</em>
+                        </p>
+                    </div>
+
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-eye"></i>
+                            <div>
+                                <h4>Visual Communication</h4>
+                                <p>All services are designed with visual-first approach</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>24/7 Availability</h4>
+                                <p>Emergency services available round the clock</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Secure & Private</h4>
+                                <p>Your communications are encrypted and secure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-graphic">
+                        <i class="fas fa-hands"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-video"></i>
+                        <div>
+                            <h4>Video Call Support</h4>
+                            <p>Available 24/7 with sign language interpreters</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Support</h4>
+                            <p>support@deafconnect.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-mobile-alt"></i>
+                        <div>
+                            <h4>Text/SMS</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" onsubmit="handleContactForm(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('loginModal')">&times;</span>
+            <h2>Login</h2>
+            <form class="auth-form" onsubmit="handleLogin(event)">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+                <p class="auth-links">
+                    <a href="#" onclick="showForgotPassword(); closeModal('loginModal')">Forgot Password?</a>
+                </p>
+                <p>Don't have an account? <a href="#" onclick="showSignup(); closeModal('loginModal')">Sign up</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signupModal')">&times;</span>
+            <h2>Sign Up</h2>
+            <form class="auth-form" onsubmit="handleSignup(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn btn-primary">Create Account</button>
+                <p>Already have an account? <a href="#" onclick="showLogin(); closeModal('signupModal')">Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div id="forgotPasswordModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('forgotPasswordModal')">&times;</span>
+            <h2>Reset Password</h2>
+            <p class="modal-description">Enter your email address and we'll send you a link to reset your password.</p>
+            <form class="auth-form" onsubmit="handleForgotPassword(event)">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Send Reset Link</button>
+                <p>Remember your password? <a href="#" onclick="showLogin(); closeModal('forgotPasswordModal')">Back to Login</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Emergency Modal -->
+    <div id="emergencyModal" class="modal">
+        <div class="modal-content emergency-content">
+            <h2>🚨 Emergency Services</h2>
+            <div class="emergency-options">
+                <button class="btn btn-emergency-option" onclick="contactEmergency('police')">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Police</span>
+                </button>
+                <button class="btn btn-emergency-option" onclick="contactEmergency('medical')">
+                    <i class="fas fa-ambulance"></i>
+                    <span>Medical</span>
+                </button>
+                <button class="btn btn-emergency-option" onclick="contactEmergency('fire')">
+                    <i class="fas fa-fire"></i>
+                    <span>Fire Department</span>
+                </button>
+            </div>
+            <button class="btn btn-secondary" onclick="closeModal('emergencyModal')">Cancel</button>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-hands"></i>
+                    <span>DeafConnect</span>
+                </div>
+                <p>&copy; 2026 DeafConnect. Empowering the deaf community.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
